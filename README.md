@@ -6,7 +6,7 @@ Tech Stack - Python (Datascience Component), Flask (Backend Component), ReactJs 
 
 Team Members - Dinithi Gamalath (Datascience Component)
              - Thinayani Gamage (Datascience Component)
-             - Deuni Chandraratne (Backend Component)
              - Disuri Gunasekera (Backend Component)
+             - Deuni Chandraratne (Backend Component)
              - Hashini Kodithuwakku (Frontend Component)
              - Maleesha Lionel (Frontend Component)
